@@ -116,6 +116,9 @@ export default function App() {
       <footer className="foot">
         {data && <p>Data through {formatDate(data.index.dataThrough)}</p>}
         <p>Draft data: GRID Open Access. Champion images: Riot Data Dragon.</p>
+        <p>
+          Part of <a href="https://lolpredictor.pro/">lolpredictor.pro</a>, home of the live Draft Predictor.
+        </p>
         <p className="foot__legal">
           Draftdle isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or
           anyone officially involved in producing or managing Riot Games properties. Riot Games, and all

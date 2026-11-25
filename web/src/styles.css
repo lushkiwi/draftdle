@@ -585,6 +585,8 @@ strong { font-weight: 600; color: var(--gold-1); }
   background: linear-gradient(90deg, transparent, var(--gold-5) 20%, var(--gold-4) 50%, var(--gold-5) 80%, transparent);
 }
 .foot__legal { color: var(--faint); font-size: 12px; }
+.foot a { color: var(--gold-2); text-underline-offset: 2px; }
+.foot a:hover { color: var(--gold-1); }
 
 /* ---------- small screens ---------- */
 @media (max-width: 560px) {
