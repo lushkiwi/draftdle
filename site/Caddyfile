@@ -1,5 +1,6 @@
-# lolpredictor.pro: the home page at /, Draftdle at /draftdle/.
-# The draft predictor is its own Railway service at predictor.lolpredictor.pro.
+# lolpredictor.pro: the home page at /, Draftdle at /draftdle/, and the draft predictor at
+# /predictor/. The predictor is its own Railway service in the same project, reached over
+# Railway's private network.
 {
 	admin off
 	auto_https off
@@ -18,8 +19,18 @@
 
 	# The predictor used to be served from the root of this domain. Send its old
 	# addresses (pages, API, images) to where it lives now.
-	@predictor path /about /api/* /static/* /img/* /health
-	redir @predictor {$PREDICTOR_URL:https://predictor.lolpredictor.pro}{uri} 308
+	@old_predictor path /about /api/* /static/* /img/*
+	redir @old_predictor /predictor{uri} 308
+
+	redir /predictor /predictor/ 308
+
+	handle_path /predictor/* {
+		reverse_proxy {$PREDICTOR_UPSTREAM:http://web.railway.internal:8080} {
+			# The predictor rate-limits by visitor address and reads it from X-Real-IP
+			# (TRUST_PROXY=1). Pass on the one Railway's edge gave this service.
+			header_up X-Real-IP {http.request.header.X-Real-IP}
+		}
+	}
 
 	redir /draftdle /draftdle/ 308
 
