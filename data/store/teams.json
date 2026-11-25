@@ -1,0 +1,471 @@
+{
+"106": {
+"colorPrimary": "#1192e8",
+"id": "106",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/9089f72e65b99e4b08e88815fffa5576",
+"name": "Rogue",
+"nameShortened": "RGE"
+},
+"20483": {
+"colorPrimary": "#FA4D56",
+"id": "20483",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/3f900588a5d1bc22435de057b77c2963",
+"name": "Anyone's Legend",
+"nameShortened": "AL"
+},
+"3113": {
+"colorPrimary": "#6105eb",
+"id": "3113",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/363f9a6c2cec06b86f2372ec4a0e6726",
+"name": "Ultra Prime",
+"nameShortened": "UP"
+},
+"3389": {
+"colorPrimary": "#34bc6e",
+"id": "3389",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/6e3304db2cad17630886f15a94c640e1",
+"name": "Pain Gaming",
+"nameShortened": "PAIN"
+},
+"340": {
+"colorPrimary": "#00884b",
+"id": "340",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/c073b6e06dbed1d34d37fdcfdda85e4d",
+"name": "FlyQuest",
+"nameShortened": "FLY"
+},
+"3483": {
+"colorPrimary": "#0072C3",
+"id": "3483",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/cfcf51afe7a2d0b7559a391e9b39f8e6",
+"name": "DN SOOPers",
+"nameShortened": "DNS"
+},
+"353": {
+"colorPrimary": "#726180",
+"id": "353",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/c69f9b19774472b7b06d183c9de2a448",
+"name": "SK Gaming",
+"nameShortened": "SK"
+},
+"356": {
+"colorPrimary": "#1192e8",
+"id": "356",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/51307a108b3e4fdc5209079079a0ed37",
+"name": "BILIBILI GAMING",
+"nameShortened": "BLG"
+},
+"368": {
+"colorPrimary": "#fa4d56",
+"id": "368",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/e6a643a21b7b0ac2253ff218993ee2da",
+"name": "LGD GAMING",
+"nameShortened": "LGD"
+},
+"369": {
+"colorPrimary": "#726180",
+"id": "369",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/a523933dbb1d3d560def090b6276fcf8",
+"name": "Oh My God",
+"nameShortened": "OMG"
+},
+"375": {
+"colorPrimary": "#c64b00",
+"id": "375",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/0a3a4f1e3b62cc86bb86284a63e62521",
+"name": "TOP ESPORTS",
+"nameShortened": "TES"
+},
+"3942": {
+"colorPrimary": "#5b6f7e",
+"id": "3942",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/badaaaa1a3d31fde4895327806534d9e",
+"name": "Fukuoka SoftBank HAWKS gaming",
+"nameShortened": "SHG"
+},
+"3946": {
+"colorPrimary": "#00539A",
+"id": "3946",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/f957a04926ba4c61fb68842fca6d723f",
+"name": "CTBC Flying Oyster",
+"nameShortened": "CFO"
+},
+"4035": {
+"colorPrimary": "#FBC817",
+"id": "4035",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/0ee8dc4cac1c6b09c4b25b7cbefc2493",
+"name": "BNK FearX",
+"nameShortened": "BFX"
+},
+"406": {
+"colorPrimary": "#FE6100",
+"id": "406",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/f6bbce9ba43dfbf1b50b6cde51fda71b",
+"name": "Hanwha Life Esports",
+"nameShortened": "HLE"
+},
+"407": {
+"colorPrimary": "#fa4d56",
+"id": "407",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/a47aaabd94d8ee66fc22a6893a48f4ae",
+"name": "KT Rolster",
+"nameShortened": "KT"
+},
+"4117": {
+"colorPrimary": "#5b6f7e",
+"id": "4117",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/5189c46a9c4d29aade0236592475c560",
+"name": "Relove Deep Cross Gaming",
+"nameShortened": "DCG"
+},
+"4144": {
+"colorPrimary": "#5b6f7e",
+"id": "4144",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/aed28289b386941396e63b58e68d3df6",
+"name": "PSG Talon",
+"nameShortened": "PSG"
+},
+"4154": {
+"colorPrimary": "#FE6100",
+"id": "4154",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/cfd90020c41f0dbb0f19b14710f106e5",
+"name": "Estral Esports",
+"nameShortened": "EST"
+},
+"418": {
+"colorPrimary": "#fbc817",
+"id": "418",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/2e1619c0d54ae6fa6f9f48dce1407557",
+"name": "GAM Esports",
+"nameShortened": "GAM"
+},
+"46236": {
+"colorPrimary": "#5b6f7e",
+"id": "46236",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/generic",
+"name": "Movistar R7",
+"nameShortened": "R7"
+},
+"47319": {
+"colorPrimary": "#d8ae18",
+"id": "47319",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/aaf047a67b0e77d2c932c5ca7a44ad92",
+"name": "Royal Never Give Up",
+"nameShortened": "RNG"
+},
+"47351": {
+"colorPrimary": "#0072c3",
+"id": "47351",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/f7d208601ddc141eb136d9aba8ae7156",
+"name": "Cloud9 Kia",
+"nameShortened": "C9"
+},
+"47363": {
+"colorPrimary": "#FFB000",
+"id": "47363",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/ff1be4367df4d5a7a47e8ce8353d1d46",
+"name": "Team Liquid Alienware",
+"nameShortened": "TLAW"
+},
+"47370": {
+"colorPrimary": "#FBC817",
+"id": "47370",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/195171114bca3c1f69136199f73fce14",
+"name": "Team Vitality",
+"nameShortened": "VIT"
+},
+"47376": {
+"colorPrimary": "#fe6100",
+"id": "47376",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/d5bd0cb8ca32672cd8608d2ad2cb039a",
+"name": "Fnatic",
+"nameShortened": "FNC"
+},
+"47380": {
+"colorPrimary": "#de8636",
+"id": "47380",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/94a774753c28adb6602d3c36e428a849",
+"name": "G2 Esports",
+"nameShortened": "G2"
+},
+"47389": {
+"colorPrimary": "#726180",
+"id": "47389",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/cca64419f3775b0067e9244360474421",
+"name": "FURIA",
+"nameShortened": "FUR"
+},
+"47435": {
+"colorPrimary": "#ff7548",
+"id": "47435",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/64b4c8501ef44ba51648a38d131d9f2e",
+"name": "Team Heretics",
+"nameShortened": "TH"
+},
+"47472": {
+"colorPrimary": "#726180",
+"id": "47472",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/529571ab502100d6ad4cde6fda36c070",
+"name": "Invictus Gaming",
+"nameShortened": "IG"
+},
+"47494": {
+"colorPrimary": "#da1e28",
+"id": "47494",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/1e7311945adc58ac807ffcf10b18d002",
+"name": "T1",
+"nameShortened": "T1"
+},
+"47497": {
+"colorPrimary": "#00884b",
+"id": "47497",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/5200f435d4391140826fada04936283c",
+"name": "100 Thieves",
+"nameShortened": "100T"
+},
+"47499": {
+"colorPrimary": "#fcb817",
+"id": "47499",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/7562a16d59f1e163bf38214c552403d9",
+"name": "Dignitas",
+"nameShortened": "DIG"
+},
+"47509": {
+"colorPrimary": "#da1e28",
+"id": "47509",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/c6afd0a1e0a16aeef299f56bc1d651a0",
+"name": "EDWARD GAMING",
+"nameShortened": "EDG"
+},
+"47514": {
+"colorPrimary": "#fa4d56",
+"id": "47514",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/bfba1ef33b3196cef656330864159955",
+"name": "FunPlus Phoenix",
+"nameShortened": "FPX"
+},
+"47558": {
+"colorPrimary": "#b69419",
+"id": "47558",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/d2eded1af01ce76afb9540de0ef8b1d8",
+"name": "Gen.G Esports",
+"nameShortened": "GEN"
+},
+"47619": {
+"colorPrimary": "#d8ae18",
+"id": "47619",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/739e7667002e441bd2596ba7fecff107",
+"name": "Movistar KOI",
+"nameShortened": "MKOI"
+},
+"47757": {
+"colorPrimary": "#008bd6",
+"id": "47757",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/54f4e80969726869b0fbf48fb9ec5b18",
+"name": "LEVIAT\u00c1N",
+"nameShortened": "LEV"
+},
+"47946": {
+"colorPrimary": "#ec3636",
+"id": "47946",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/f346cc35b3d07978fa664bad6b6715b4",
+"name": "LOS",
+"nameShortened": "LOS"
+},
+"47960": {
+"colorPrimary": "#CB71D7",
+"id": "47960",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/c6b8fc94efc77793bf8a3bec217e9040",
+"name": "LOUD",
+"nameShortened": "LOUD"
+},
+"47961": {
+"colorPrimary": "#1e80dc",
+"id": "47961",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/6470bf630495e659e6120d516a2f790c",
+"name": "KIWOOM DRX",
+"nameShortened": "KRX"
+},
+"48007": {
+"colorPrimary": "#10cb48",
+"id": "48007",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/03ff74c930bfb9ad4385287baac42e98",
+"name": "Karmine Corp Blue",
+"nameShortened": "KCB"
+},
+"48173": {
+"colorPrimary": "#5b6f7e",
+"id": "48173",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/5fc2be84ac533a23b4c47fe1a5f9b8a8",
+"name": "Vivo Keyd Stars",
+"nameShortened": "VKS"
+},
+"48179": {
+"colorPrimary": "#71CDDD",
+"id": "48179",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/1c4e991b3a2ec38bc188409b6dcf6427",
+"name": "Dplus KIA",
+"nameShortened": "DK"
+},
+"52416": {
+"colorPrimary": "#5b6f7e",
+"id": "52416",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/2722c22bfb10c68858dd358e13fe3fc5",
+"name": "Disguised",
+"nameShortened": "DSG"
+},
+"52541": {
+"colorPrimary": "#5b6f7e",
+"id": "52541",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/0d75debf25baf1d1c5eb26e8d4497cdf",
+"name": "NRG Kia",
+"nameShortened": "NRG"
+},
+"52572": {
+"colorPrimary": "#5b6f7e",
+"id": "52572",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/391029aaa2bbd22ffa4c84b98d5c0ae4",
+"name": "Immortals Progressive",
+"nameShortened": "IMT"
+},
+"52573": {
+"colorPrimary": "#FA4D56",
+"id": "52573",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/81c89d9a51f0f48ad863031b7966267f",
+"name": "RED Kalunga",
+"nameShortened": "RED"
+},
+"52606": {
+"colorPrimary": "#5b6f7e",
+"id": "52606",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/eb2b22333b15af55973d4f5dd03f83c1",
+"name": "THUNDER TALK GAMING",
+"nameShortened": "TT"
+},
+"52661": {
+"colorPrimary": "#5b6f7e",
+"id": "52661",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/7df957bb35378ac0ba4dcd1cdb50ee83",
+"name": "Shifters",
+"nameShortened": "SHFT"
+},
+"52726": {
+"colorPrimary": "#5b6f7e",
+"id": "52726",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/e951d09e1ea35d65144abf78b15c7456",
+"name": "Suzhou LNG Esports",
+"nameShortened": "LNG"
+},
+"52747": {
+"colorPrimary": "#DA1E28",
+"id": "52747",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/15cf94cff3b13fd908e2b79576b8e6f0",
+"name": "NONGSHIM RED FORCE",
+"nameShortened": "NS"
+},
+"52796": {
+"colorPrimary": "#5b6f7e",
+"id": "52796",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/152f255d1328421284d3ff60424b8e00",
+"name": "Beijing JDG Esports",
+"nameShortened": "JDG"
+},
+"52817": {
+"colorPrimary": "#00884B",
+"id": "52817",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/8fcd5ca8c455d1173afc0815b7321b7a",
+"name": "HANJIN BRION",
+"nameShortened": "BRO"
+},
+"52822": {
+"colorPrimary": "#5b6f7e",
+"id": "52822",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/8383962348428abb759211ca64536c06",
+"name": "WeiboGaming",
+"nameShortened": "WBG"
+},
+"52905": {
+"colorPrimary": "#5b6f7e",
+"id": "52905",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/ca79f71f4b21b081fa73eca82517dd18",
+"name": "Shenzhen NINJAS IN PYJAMAS",
+"nameShortened": "NIP"
+},
+"52910": {
+"colorPrimary": "#5b6f7e",
+"id": "52910",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/610e999679cee0189eee94fd9921f728",
+"name": "Xi'an Team WE",
+"nameShortened": "WE"
+},
+"52978": {
+"colorPrimary": "#5b6f7e",
+"id": "52978",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/77515352f8b39cb04a93b4539c7dfb3b",
+"name": "MVK Esports",
+"nameShortened": "MVK"
+},
+"53073": {
+"colorPrimary": "#5b6f7e",
+"id": "53073",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/25c81a9203d53e13e0dc9ab7d0dc35a0",
+"name": "Shopify Rebellion",
+"nameShortened": "SR"
+},
+"53165": {
+"colorPrimary": "#5b6f7e",
+"id": "53165",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/0c73991760c7d80df981a06e99c7cd51",
+"name": "Karmine Corp",
+"nameShortened": "KC"
+},
+"53168": {
+"colorPrimary": "#5b6f7e",
+"id": "53168",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/af80b36401e45be0a5eb13549ff4128f",
+"name": "GIANTX",
+"nameShortened": "GX"
+},
+"54198": {
+"colorPrimary": "#5b6f7e",
+"id": "54198",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/e6b15b1910b92edfa85729a29ef40e08",
+"name": "LYON",
+"nameShortened": "LYON"
+},
+"54284": {
+"colorPrimary": "#5b6f7e",
+"id": "54284",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/415cfdbb29b0f073df49ad8df54a1dcc",
+"name": "Isurus",
+"nameShortened": "ISG"
+},
+"54305": {
+"colorPrimary": "#5b6f7e",
+"id": "54305",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/c98dbd7b5890df5883e249da141d9572",
+"name": "Team Secret Whales",
+"nameShortened": "TSW"
+},
+"54398": {
+"colorPrimary": "#C4881C",
+"id": "54398",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/5dc2f19ff71886ba3410bfb13789539d",
+"name": "Los Ratones",
+"nameShortened": "LR"
+},
+"55749": {
+"colorPrimary": "#5b6f7e",
+"id": "55749",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/af2a05c3739af4d1bef50163692d78e0",
+"name": "Natus Vincere",
+"nameShortened": "NAVI"
+},
+"56389": {
+"colorPrimary": "#DA1E28",
+"id": "56389",
+"logoUrl": "https://cdn.grid.gg/assets/team-logos/f168d90305c7482ac4c9281bdeb8a16d",
+"name": "Sentinels",
+"nameShortened": "SEN"
+}
+}
