@@ -3,7 +3,7 @@ import { actingLine, answerOf, currentAction } from "../game/draft";
 import { buildHints } from "../game/hints";
 import { guess, MAX_GUESSES, revealedHints, type RoundState, unavailableReason, wrongGuesses } from "../game/round";
 import type { Champion, Puzzle } from "../game/types";
-import { ChampIcon } from "./ChampIcon";
+import { ChampArt, ChampIcon } from "./ChampIcon";
 import { DraftBoard } from "./DraftBoard";
 import { GuessBox } from "./GuessBox";
 import { GuessList } from "./GuessList";
@@ -54,16 +54,13 @@ export function RoundView({ puzzle, round, champions, champs, onChange, result, 
     <div className="round">
       <DraftBoard game={puzzle.game} step={puzzle.step} status={round.status} champs={champs} />
 
-      <p className={`turn turn--${action.side}`}>
-        {playing ? (
-          <>
-            <span className="turn__dot" aria-hidden="true" />
-            {actingLine(puzzle.game, puzzle.step)}
-          </>
-        ) : (
-          <>Draft complete</>
-        )}
-      </p>
+      {playing && (
+        <p className={`turn turn--${action.side}`}>
+          <span className="turn__team">{puzzle.game[action.side].short}</span>
+          <span className="turn__verb">{action.type === "ban" ? "Banning" : "Picking"}</span>
+          <span className="sr-only">: {actingLine(puzzle.game, puzzle.step)}</span>
+        </p>
+      )}
 
       {playing ? (
         <div className="play">
@@ -100,18 +97,23 @@ function ResultCard({
   const champ = champs.get(answer);
   const action = currentAction(g, puzzle.step);
   const won = round.status === "won";
-  const heading = won
+  const heading = won ? "Victory" : "Defeat";
+  const sub = won
     ? `Got it in ${round.guesses.length}/${MAX_GUESSES}`
     : round.gaveUp
-      ? "You gave up"
+      ? "You dodged"
       : "Out of guesses";
   const winner = g.winner ? g[g.winner] : null;
   return (
     <section className={`result result--${won ? "won" : "lost"}`} aria-labelledby="result-title">
+      <ChampArt id={answer} kind="centered" className="result__splash" />
+      <h2 id="result-title" className="result__title">
+        {heading}
+        <span className="result__sub">{sub}</span>
+      </h2>
       <div className="result__answer">
-        <ChampIcon champ={champ} id={answer} size={64} decorative />
+        <ChampIcon champ={champ} id={answer} size={56} decorative />
         <div>
-          <h2 id="result-title" className="result__title">{heading}</h2>
           <p className="result__line">
             {g[action.side].short} {action.type === "ban" ? "banned" : "picked"} <strong>{champ?.name ?? answer}</strong>
           </p>

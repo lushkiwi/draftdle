@@ -60,10 +60,19 @@ export default function App() {
     <div className="app">
       <header className="top">
         <h1 className="brand">
-          <span className="brand__mark" aria-hidden="true">
-            <i /><i />
-          </span>
-          Draftdle
+          <svg className="brand__mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+            <defs>
+              <linearGradient id="brand-gold" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stopColor="#f0e6d2" />
+                <stop offset="0.5" stopColor="#c8aa6e" />
+                <stop offset="1" stopColor="#785a28" />
+              </linearGradient>
+            </defs>
+            <path d="M16 1.5 30.5 16 16 30.5 1.5 16Z" fill="none" stroke="url(#brand-gold)" strokeWidth="1.6" />
+            <path d="M15.2 6.5 6.5 16l8.7 9.5Z" fill="#2c8cf4" />
+            <path d="M16.8 6.5 25.5 16l-8.7 9.5Z" fill="#e84057" />
+          </svg>
+          <span className="brand__word">Draftdle</span>
         </h1>
         <nav className="tabs" aria-label="Mode">
           {(["daily", "infinite"] as const).map((m) => (

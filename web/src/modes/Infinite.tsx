@@ -115,8 +115,13 @@ export function Infinite({ data, shareUrl }: { data: AppData; shareUrl: string }
           champs={data.champs}
           onChange={onChange}
           controls={
-            <button type="button" className="btn btn--ghost" onClick={() => onChange(giveUp(load.round))}>
-              Give up
+            <button
+              type="button"
+              className="btn btn--ghost"
+              title="Give up and see the answer"
+              onClick={() => onChange(giveUp(load.round))}
+            >
+              Dodge
             </button>
           }
           result={

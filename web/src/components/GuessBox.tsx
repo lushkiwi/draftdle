@@ -146,7 +146,7 @@ export function GuessBox({ champions, reasonFor, onGuess, onMessage, label }: Pr
             inputRef.current?.focus();
           }}
         >
-          Guess
+          Lock in
         </button>
       </div>
       <ul

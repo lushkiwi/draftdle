@@ -75,3 +75,11 @@ export function actingLine(game: Game, step: number): string {
   const a = currentAction(game, step);
   return `${game[a.side].short} is ${a.type === "ban" ? "banning" : "picking"}`;
 }
+
+/** "Ban phase 1" … "Pick phase 2" for a step in the standard 20-action draft. */
+export function phaseOf(step: number): string {
+  if (step < 6) return "Ban phase 1";
+  if (step < 12) return "Pick phase 1";
+  if (step < 16) return "Ban phase 2";
+  return "Pick phase 2";
+}

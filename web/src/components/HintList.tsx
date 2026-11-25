@@ -11,6 +11,8 @@ interface Props {
   champs: Map<string, Champion>;
 }
 
+const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
+
 const LEAGUE_COLOR: Record<string, string> = {
   LCK: "#f0b94d",
   LPL: "#ff5b4f",
@@ -25,8 +27,8 @@ export function HintList({ hints, revealed, champs }: Props) {
   const shown = Math.min(revealed, hints.length);
   return (
     <section className="hints" aria-labelledby="hints-title">
-      <div className="hints__head">
-        <h2 id="hints-title" className="section-title">Hints</h2>
+      <div className="divider">
+        <h2 id="hints-title" className="divider__title">Hints</h2>
         <ol className="hints__track" aria-label={`${shown} of ${hints.length} hints unlocked`}>
           {hints.map((h, i) => (
             <li key={h.id} className={i < shown ? "is-on" : ""} />
@@ -46,7 +48,7 @@ export function HintList({ hints, revealed, champs }: Props) {
                 <span className="hint__icon"><HintIcon id={h.id} /></span>
                 <h3 className="hint__title">{h.title}</h3>
                 {open ? (
-                  <span className="hint__n">{i + 1}</span>
+                  <span className="hint__n">{ROMAN[i] ?? i + 1}</span>
                 ) : (
                   <span className="hint__locked">
                     <LockIcon />
