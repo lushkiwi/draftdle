@@ -6,6 +6,7 @@ import { giveUp, newRound, type RoundState } from "../game/round";
 import { shareText } from "../game/share";
 import { type Streak, updateStreak } from "../game/stats";
 import { readJSON, writeJSON } from "../game/storage";
+import { trackRound } from "../game/track";
 import type { Puzzle } from "../game/types";
 import type { AppData } from "./types";
 
@@ -119,7 +120,11 @@ export function Infinite({ data, shareUrl }: { data: AppData; shareUrl: string }
               type="button"
               className="btn btn--ghost"
               title="Give up and see the answer"
-              onClick={() => onChange(giveUp(load.round))}
+              onClick={() => {
+                const s = giveUp(load.round);
+                trackRound(load.puzzle, load.round, s);
+                onChange(s);
+              }}
             >
               Dodge
             </button>
@@ -129,7 +134,7 @@ export function Infinite({ data, shareUrl }: { data: AppData; shareUrl: string }
               <button type="button" className="btn btn--primary" onClick={() => next(filters)} autoFocus>
                 Next draft
               </button>
-              <ShareButton text={shareText(load.puzzle, load.round, shareUrl)} />
+              <ShareButton text={shareText(load.puzzle, load.round, shareUrl)} mode="infinite" />
             </div>
           }
         />

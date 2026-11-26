@@ -32,6 +32,18 @@
 		}
 	}
 
+	# Visitor analytics: Umami, its own service in this project. Only the tracker script and
+	# the endpoint it posts to are served here, from this domain, so privacy blockers that drop
+	# third-party trackers don't skew the counts. The dashboard is at stats.lolpredictor.pro.
+	@analytics path /a/script.js /a/api/send
+	handle @analytics {
+		uri strip_prefix /a
+		reverse_proxy {$UMAMI_UPSTREAM:http://umami.railway.internal:3000} {
+			# Umami reads the visitor address from X-Real-IP (CLIENT_IP_HEADER).
+			header_up X-Real-IP {http.request.header.X-Real-IP}
+		}
+	}
+
 	redir /draftdle /draftdle/ 308
 
 	handle_path /draftdle/* {

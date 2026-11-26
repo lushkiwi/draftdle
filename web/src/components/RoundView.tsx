@@ -1,6 +1,7 @@
 import { type ReactNode, useCallback, useMemo, useState } from "react";
 import { actingLine, answerOf, currentAction } from "../game/draft";
 import { buildHints } from "../game/hints";
+import { trackRound } from "../game/track";
 import { guess, MAX_GUESSES, revealedHints, type RoundState, unavailableReason, wrongGuesses } from "../game/round";
 import type { Champion, Puzzle } from "../game/types";
 import { ChampArt, ChampIcon } from "./ChampIcon";
@@ -43,6 +44,7 @@ export function RoundView({ puzzle, round, champions, champs, onChange, result, 
         const unlocked = hints[revealedHints(puzzle, r.state) - 1];
         setMessage(`${name} is wrong.${unlocked ? ` Hint unlocked: ${unlocked.title}.` : ""}`);
       }
+      trackRound(puzzle, round, r.state);
       onChange(r.state);
     },
     [puzzle, round, known, champs, hints, onChange],

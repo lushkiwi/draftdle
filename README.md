@@ -53,6 +53,28 @@ python3 -m pytest tests          # pipeline
 cd web && npm test               # game logic
 ```
 
+## Analytics
+
+lolpredictor.pro counts visits with a self-hosted [Umami](https://umami.is) (the `umami`
+service in the Railway project; dashboard at https://stats.lolpredictor.pro). It sets no cookies
+and stores no IP addresses. Caddy serves its script and collect endpoint from the site itself, at
+`/a/script.js` and `/a/api/send`, and the script only records on `lolpredictor.pro`, so local
+dev and previews don't count.
+
+Events (`web/src/game/track.ts`, `site/home/index.html`, and the predictor's `app.js`):
+
+| Event | When | Data |
+|---|---|---|
+| `draftdle_start` | first guess of a round | mode, league, kind (pick/ban), puzzle (daily) |
+| `draftdle_finish` | round won, lost or dodged | the above plus result, guesses |
+| `draftdle_share` | Share pressed | mode, copied |
+| `home_open` | a home-page card clicked | tool |
+| `predictor_draft` / `predictor_draft_done` | first / last action of a draft | game |
+| `predictor_game_recorded` | a game's winner recorded | game |
+
+To leave your own visits out, run `localStorage.setItem("umami.disabled", "1")` in the browser
+console on lolpredictor.pro.
+
 ## Data and licences
 
 Draft data from GRID Open Access; older patches and positions from Oracle's Elixir

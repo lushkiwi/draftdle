@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { track } from "../game/track";
 
 async function copy(text: string): Promise<boolean> {
   try {
@@ -25,7 +26,7 @@ async function copy(text: string): Promise<boolean> {
   }
 }
 
-export function ShareButton({ text }: { text: string }) {
+export function ShareButton({ text, mode }: { text: string; mode: "daily" | "infinite" }) {
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
   const timer = useRef<number>();
   useEffect(() => () => window.clearTimeout(timer.current), []);
@@ -36,6 +37,7 @@ export function ShareButton({ text }: { text: string }) {
         className="btn btn--primary"
         onClick={async () => {
           const ok = await copy(text);
+          track("draftdle_share", { mode, copied: ok });
           setState(ok ? "copied" : "failed");
           window.clearTimeout(timer.current);
           if (ok) timer.current = window.setTimeout(() => setState("idle"), 2500);

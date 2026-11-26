@@ -115,7 +115,7 @@ export default function App() {
 
       <footer className="foot">
         {data && <p>Data through {formatDate(data.index.dataThrough)}</p>}
-        <p>Draft data: GRID Open Access. Champion images: Riot Data Dragon.</p>
+        <p>Draft data: GRID Open Access. Champion images: Riot Data Dragon. Visits are counted anonymously, without cookies.</p>
         <p>
           Part of <a href="https://lolpredictor.pro/">lolpredictor.pro</a>, home of the live Draft Predictor.
         </p>

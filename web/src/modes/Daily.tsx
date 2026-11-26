@@ -123,7 +123,7 @@ export function Daily({ data, shareUrl }: Props) {
         result={
           <>
             <div className="result__actions">
-              <ShareButton text={shareText(puzzle, round, shareUrl)} />
+              <ShareButton text={shareText(puzzle, round, shareUrl)} mode="daily" />
             </div>
             <Countdown onRollover={rollover} />
             <StatsView stats={stats} highlight={round.status === "won" ? round.guesses.length : undefined} />
