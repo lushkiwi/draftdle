@@ -1,10 +1,15 @@
 # Draftdle
 
+**Play it: [draftdle.vercel.app](https://draftdle.vercel.app)**
+
 Guess the next champion in a real pro League of Legends draft. A draft from the LCK, LPL, LEC,
 LCS, Worlds, MSI or First Stand (2024 onward) is paused before one ban or pick, and each wrong
 guess unlocks a hint: the event, the patch and series score, the Fearless state, the rosters,
 the role, and the champion's class and how often it was drafted on that patch. Seven guesses.
 There is one puzzle a day, and an infinite mode with league and year filters.
+
+The puzzles come from about 5,300 pro games (2,195 series) pulled from GRID's esports API. The
+data is built by a Python pipeline and served as a static Vite + React + TypeScript site.
 
 ## Layout
 
